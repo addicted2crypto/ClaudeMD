@@ -28,7 +28,7 @@ The Self-Audit addendum is the differentiator. The file's own rules apply to cha
 ## Install
 
 ```bash
-curl -O https://raw.githubusercontent.com/willisdeving/claude-rules/main/CLAUDE.md
+curl -O https://raw.githubusercontent.com/willisdeving/claude-rules/master/CLAUDE.md
 ```
 
 Drop the file at the root of any repository where an LLM coding agent will work. Claude Code reads `CLAUDE.md` automatically from the working directory and parent directories. Other agents may require explicit reference in their system prompts.
