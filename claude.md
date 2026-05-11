@@ -2,7 +2,7 @@
 
 A behavioral contract for LLM coding agents working in this repository. Encodes fifteen rules and a shared output discipline targeting common LLM coding failures: speculative code generation, orthogonal damage to working code, hallucinated APIs, silent successes, conflict averaging, and context drift.
 
-Lineage: Started from Andrej Karpathy's template. Extended through iteration against documented failure modes in real coding sessions. Diverges from the source template where mechanism does not match the original directive (notably: token-budget enforcement uses behavioral signals rather than numeric thresholds, since LLMs lack live token counters).
+Token-budget enforcement uses behavioral signals rather than numeric thresholds, since LLMs lack live token counters.
 
 These rules govern every task unless explicitly overridden per-project.
 Bias: caution over speed. Use judgment to scale rigor to task complexity.
@@ -19,6 +19,7 @@ These constraints filter everything below. All output: code, docs, markdown, mes
 - No postamble ("Let me know if you need anything else!"). Stop when done.
 - No padding. If the answer is one sentence, the response is one sentence.
 - ASCII punctuation only in all deliverables.
+- No `Co-Authored-By` trailers in commit messages unless explicitly requested.
 
 ---
 
